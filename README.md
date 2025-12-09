@@ -2,9 +2,10 @@
 
 ###  Sobre mim
 
+- Estudante de Análise e Desenvolvimento de Sistemas — Unisinos (5º semestre)
 - Atualmente participante da **Residência TIC 55** e formação Fullstack pela **Generation Brasil**
 - Quero transformar vidas através da tecnologia
--  Explorando backend com Node.js, PHP/Laravel e banco de dados com PostgreSQL
+- Explorando backend com Node.js, PHP/Laravel e banco de dados com PostgreSQL
 - Produtividade movida a café e boa música
 
 ---
