@@ -42,12 +42,11 @@ Git • GitHub • Docker • Postman/Insomnia • Composer
 
 ---
 
-## 🚀 Projeto em Destaque
+## Projeto em Destaque
 
-### 📘 **BlogPessoal – Fullstack**
-Projeto completo com autenticação, CRUD, integração entre frontend e backend e organização em padrões profissionais.
-
-🔗 *https://github.com/edduarte-dev/blogpessoal_nest*
+### **LevelUp-Body – Fullstack Developer**
+Projeto de academia virtual, treinos em casa.
+🔗 *https://levelup-body.vercel.app/*
 
 ---
 
